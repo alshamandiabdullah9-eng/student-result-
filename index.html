@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Result System</title>
+
+<style>
+body{
+font-family:Arial;
+background:#eee;
+margin:0;
+}
+
+.page{
+display:none;
+padding:20px;
+}
+
+#loginPage{
+display:flex;
+height:100vh;
+justify-content:center;
+align-items:center;
+}
+
+.box{
+background:white;
+padding:20px;
+width:300px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+input,button{
+width:100%;
+padding:10px;
+margin:5px 0;
+}
+
+button{
+background:green;
+color:white;
+border:0;
+cursor:pointer;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:15px;
+}
+
+td,th{
+border:1px solid #ccc;
+padding:10px;
+text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<!-- LOGIN PAGE -->
+<div id="loginPage">
+<div class="box">
+<h2>Student Login</h2>
+
+<input id="id" placeholder="Student ID">
+<input id="pass" type="password" placeholder="Password">
+
+<button onclick="login()">Login</button>
+</div>
+</div>
+
+<!-- RESULT PAGE -->
+<div id="resultPage" class="page">
+
+<div style="text-align:center;">
+<img src="https://via.placeholder.com/120">
+<h2>Faculty of Pharmacy</h2>
+</div>
+
+<p><b>Name:</b> Abdullah Abdulhameed Ali</p>
+<p><b>ID:</b> 20241057</p>
+
+<table>
+<tr>
+<th>Subject</th>
+<th>Score</th>
+<th>Grade</th>
+</tr>
+
+<tr><td>Biochemistry</td><td>160/200</td><td>A</td></tr>
+<tr><td>Histology</td><td>88/100</td><td>B+</td></tr>
+<tr><td>Anatomy</td><td>50/50</td><td>A+</td></tr>
+<tr><td>Physical Pharmacy</td><td>102/150</td><td>B</td></tr>
+<tr><td>Organic Chemistry</td><td>120/150</td><td>B+</td></tr>
+<tr><td>Communication Skills</td><td>45/50</td><td>A</td></tr>
+
+</table>
+
+<h3 style="text-align:center;">GPA: 2.92</h3>
+
+<button onclick="window.print()">Print Result</button>
+
+</div>
+
+<script>
+function login(){
+
+let id=document.getElementById("id").value;
+let pass=document.getElementById("pass").value;
+
+if(id==="20241057" && pass==="123456"){
+document.getElementById("loginPage").style.display="none";
+document.getElementById("resultPage").style.display="block";
+}else{
+alert("Wrong ID or Password");
+}
+
+}
+</script>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
